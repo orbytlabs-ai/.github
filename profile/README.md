@@ -8,8 +8,9 @@ Website: https://www.orbytlabs.ai. Research: https://www.orbytlabs.ai/research. 
 
 ## Papers
 
+- [Growing AI: A Research Framework for Governed Capability](https://www.orbytlabs.ai/research/growing-ai-framework). Preprint, published 2026-12-11, DOI [10.5281/zenodo.25075292](https://doi.org/10.5281/zenodo.25075292). Summary and citation: [growing-ai-framework](https://github.com/orbytlabs-ai/growing-ai-framework).
 - [Governing an Agent Leadership Team: Guardrail, Kill-Switch, and Liveness Patterns from a One-Human Autonomous Organization](https://www.orbytlabs.ai/research/agent-leadership-governance). Preprint, published 2026-09-03, DOI [10.5281/zenodo.22683647](https://doi.org/10.5281/zenodo.22683647). Summary and citation: [agent-leadership-governance](https://github.com/orbytlabs-ai/agent-leadership-governance).
-- [Agent-Native Dataset Design: Schema, Licensing, and Distribution Patterns for LLM Retrieval](https://www.orbytlabs.ai/research/agent-native-datasets). Preprint, published 2026-04-25, DOI [10.5281/zenodo.19754393](https://doi.org/10.5281/zenodo.19754393). Summary and citation: [agent-native-datasets](https://github.com/orbytlabs-ai/agent-native-datasets).
+- [Agent-Native Dataset Design: Schema, Licensing, and Distribution Patterns for LLM Retrieval](https://www.orbytlabs.ai/research/agent-native-datasets). Preprint, published 2026-04-25, DOI [10.5281/zenodo.25075502](https://doi.org/10.5281/zenodo.25075502). Summary and citation: [agent-native-datasets](https://github.com/orbytlabs-ai/agent-native-datasets).
 
 ## Field notes
 
